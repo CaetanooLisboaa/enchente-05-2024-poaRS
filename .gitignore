@@ -1,0 +1,7 @@
+# Mancha de inundação da equipe da UFRGS: baixar pelo storymap (ver README)
+data/enchente.kmz
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
